@@ -7,12 +7,16 @@
 ## Changes Made
 
 ### State Diagram
+
 - No changes were required by the instructor.
 
 ### Activity Diagram
-- Removed the second Activity Diagram.
-- Modified the first Activity Diagram based on the instructor's feedback.
-- Removed the initial diagram draft that was not presented.
+
+- Presented the initial Activity Diagram.
+
+- Added a second type of Activity Diagram using Swimlanes.
+
+- The Swimlane Activity Diagram was not presented to the instructor.
 
 ## Additional Notes
-Both the State Diagram and Activity Diagram were presented on November 2.
+Both the State Diagram and the initial Activity Diagram were presented on November 2.
